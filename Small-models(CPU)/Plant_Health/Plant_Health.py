@@ -76,8 +76,8 @@ for item,value in enumerate(Prediction):
     print(f"Prediction: {Prediction[item]} | Confidence: {confidence}")
 
 ''' 
-Must be: Prediction: Moderate Stress
-         Prediction: High Stress
-         Prediction: Healthy
-         Prediction: Moderate Stress
+Prediction must be: Prediction: Moderate Stress
+                    Prediction: High Stress
+                    Prediction: Healthy
+                    Prediction: Moderate Stress
 '''
