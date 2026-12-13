@@ -1,7 +1,7 @@
 import pandas
 from sklearn.ensemble import RandomForestClassifier
 
-plants_data = pandas.read_csv("plant_health_data.csv")
+plants_data = pandas.read_csv("data.csv")
 
 x = plants_data.drop(columns=["Timestamp","Plant_ID","Plant_Health_Status"])
 y = plants_data["Plant_Health_Status"]
